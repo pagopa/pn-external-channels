@@ -45,6 +45,9 @@ public class DeduplicaService {
                     break;
                 case "00500":
                     return Mono.error(new ResponseStatusException(HttpStatus.INTERNAL_SERVER_ERROR, "Internal Server Error"));
+                case "80120":
+                    if("80120".equals(masterIn.getCap())) masterIn.setCap("80124");
+                    slaveIn.setCap("80124");
                 default:
                     try {
                         addressUtils.verifyCapAndCity(slaveIn.getCap(), slaveIn.getProvincia(), slaveIn.getLocalita());
