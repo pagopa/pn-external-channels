@@ -33,7 +33,7 @@
     "JobCronExpression":"*/5 * * * * *",
     "UseDynamodb": "true",
     "PnAddressManagerBaseUrl": "http://internal-EcsA-2023050408154491860000000d-472969274.eu-south-1.elb.amazonaws.com:8080",
-    "PnAddressManagerCallbackAfterMinutes": "0",
+    "PnAddressManagerCallbackAfterMinutes": "2",
     "JavaToolOptions": "-XX:MaxDirectMemorySize=1G",
     "CpuValue": "2048",
     "MemoryAmount": "4GB",
