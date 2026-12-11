@@ -37,5 +37,5 @@
     "JavaToolOptions": "-XX:MaxDirectMemorySize=1G",
     "CpuValue": "2048",
     "MemoryAmount": "4GB",
-    "ContainerImageUri":"911845998067.dkr.ecr.eu-south-1.amazonaws.com/pn-external-channels@sha256:9e8453e9af40f1a6b2341e2dbbd198bf46b22e5f7b31dd01583f38cbe8bc30a9"
+    "ContainerImageUri":"911845998067.dkr.ecr.eu-south-1.amazonaws.com/pn-external-channels@sha256:6ef88376257e9fc89111756adfdad1b8b4a5a91e3560d754ff5994059df7f0b8"
 }
