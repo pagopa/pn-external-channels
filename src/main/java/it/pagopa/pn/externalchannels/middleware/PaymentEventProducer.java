@@ -81,7 +81,7 @@ public class PaymentEventProducer {
                 .paymentDateTime(request.getPaymentDateTime())
                 .totalNotice("1")
                 .touchpoint("Example Touchpoint")
-                .paymentChannel("IO")
+                .paymentChannel(request.getPaymentChannel())
                 .build();
     }
 
