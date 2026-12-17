@@ -160,6 +160,10 @@ components:
           description: Importo del pagamento in eurocent
           type: string
           example: "1000"
+        paymentChannel:
+          description: paymentChanell
+          type: string
+          example: "1000"
 
     OnboardingRequest:
       type: object
